@@ -1,0 +1,53 @@
+{
+  "name": "dsh-tencent-model-sync",
+  "version": "0.1.0",
+  "description": "Auto-sync the Tencent TokenHub model catalog into the DeepSeek Harness Desktop tencent provider.",
+  "license": "MIT",
+  "author": "AutoMantou",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cli": "./lib/cli.js"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/sync-core.test.mjs test/sync-flow.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/The-five-stooges/dsh-tencent-model-sync.git"
+  },
+  "homepage": "https://github.com/The-five-stooges/dsh-tencent-model-sync#readme",
+  "bugs": {
+    "url": "https://github.com/The-five-stooges/dsh-tencent-model-sync/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tencent",
+    "tokenhub",
+    "model-sync",
+    "models"
+  ],
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-0 <0.4.0-0",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

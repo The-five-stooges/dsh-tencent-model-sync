@@ -1,0 +1,3 @@
+- insert:
+    - id: tencent-model-sync
+      name: dsh-tencent-model-sync

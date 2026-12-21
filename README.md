@@ -1,6 +1,5 @@
 # dsh-tencent-model-sync
 
-[![npm](https://img.shields.io/npm/v/dsh-tencent-model-sync)](https://www.npmjs.com/package/dsh-tencent-model-sync)
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 **让 DeepSeek Harness Desktop 的腾讯 TokenHub 渠道自动跟上官方模型列表。**
@@ -31,7 +30,16 @@
 
 ## 安装
 
-在 DSH Desktop 的插件市场/插件页面搜索 `dsh-tencent-model-sync` 一键安装，或使用官方 CLI：
+在 DSH Desktop 的插件市场搜索 `dsh-tencent-model-sync` 一键安装。市场条目可以使用 npm 包或 GitHub Release 的预构建 `.tgz`。
+
+也可以从 GitHub Release 手动安装预构建包（无需本地构建）：
+
+```sh
+dsh plugin --profile desktop add \
+  https://github.com/The-five-stooges/dsh-tencent-model-sync/releases/download/v0.1.0/dsh-tencent-model-sync-0.1.0.tgz
+```
+
+发布到 npm 后还可以直接执行：
 
 ```sh
 dsh plugin --profile desktop add dsh-tencent-model-sync
